@@ -1,0 +1,129 @@
+msgid ""
+msgstr ""
+"Content-Type: text/plain; charset=UTF-8\n"
+
+msgid "SizeMatch charts"
+msgstr ""
+
+msgid "SizeMatch"
+msgstr ""
+
+msgid "Enter your own size chart for each product type. Use the ranges your brand publishes; the helper only compares shopper numbers with these ranges."
+msgstr ""
+
+msgid "Columns: size, then any of height_min/max (cm), weight_min/max (kg), chest_min/max, waist_min/max, hip_min/max (cm). Leave a cell empty when your chart has no value."
+msgstr ""
+
+msgid "Example (fictional)"
+msgstr ""
+
+msgid "Add a chart"
+msgstr ""
+
+msgid "Chart name"
+msgstr ""
+
+msgid "Delete"
+msgstr ""
+
+msgid "Note shown under every result"
+msgstr ""
+
+msgid "Chart is empty."
+msgstr ""
+
+msgid "The first column must be named \"size\"."
+msgstr ""
+
+msgid "Unknown column \"%s\" was ignored."
+msgstr ""
+
+msgid "Line %d has no size label and was skipped."
+msgstr ""
+
+msgid "%1$s range for size %2$s needs two numbers, min not above max. Skipped."
+msgstr ""
+
+msgid "Size %s has no usable ranges and was skipped."
+msgstr ""
+
+msgid "This compares your numbers with our size chart only. It is an estimate, not a guarantee of fit. Fit also depends on the style, fabric and how you like to wear it."
+msgstr ""
+
+msgid "Height"
+msgstr ""
+
+msgid "Weight"
+msgstr ""
+
+msgid "Chest"
+msgstr ""
+
+msgid "Waist"
+msgstr ""
+
+msgid "Hip"
+msgstr ""
+
+msgid "Enter at least one number."
+msgstr ""
+
+msgid "Your numbers fall within size %s on our chart."
+msgstr ""
+
+msgid "Your numbers fall between sizes %s on our chart."
+msgstr ""
+
+msgid "No size on our chart fits all your numbers. Closest: %s."
+msgstr ""
+
+msgid "Your numbers are outside our chart. Please contact us before ordering."
+msgstr ""
+
+msgid "within %1$s to %2$s"
+msgstr ""
+
+msgid "%s below the range"
+msgstr ""
+
+msgid "%s above the range"
+msgstr ""
+
+msgid "not on this chart"
+msgstr ""
+
+msgid "Based on height and weight only. Adding chest, waist or hip makes this more reliable."
+msgstr ""
+
+msgid "Chosen by your body measurements, which count first. Your height and weight fall outside this size's range on our chart."
+msgstr ""
+
+msgid "cm"
+msgstr ""
+
+msgid "kg"
+msgstr ""
+
+msgid "%1$s: %2$s"
+msgstr ""
+
+msgid " or "
+msgstr ""
+
+msgid "SizeMatch: chart not found. Check Settings > SizeMatch."
+msgstr ""
+
+msgid "Enter what you know. Nothing you type leaves this page or is saved."
+msgstr ""
+
+msgid "Find my size"
+msgstr ""
+
+msgid "None"
+msgstr ""
+
+msgid "SizeMatch chart"
+msgstr ""
+
+msgid "Find your size"
+msgstr ""

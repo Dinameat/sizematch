@@ -1,0 +1,131 @@
+msgid ""
+msgstr ""
+"Content-Type: text/plain; charset=UTF-8\n"
+"Language: fa_IR\n"
+"Plural-Forms: nplurals=1; plural=0;\n"
+
+msgid "SizeMatch charts"
+msgstr "جدول‌های SizeMatch"
+
+msgid "SizeMatch"
+msgstr "SizeMatch"
+
+msgid "Enter your own size chart for each product type. Use the ranges your brand publishes; the helper only compares shopper numbers with these ranges."
+msgstr "برای هر نوع محصول جدول سایز خودتان را وارد کنید. از بازه‌هایی که برندتان منتشر می‌کند استفاده کنید؛ این ابزار فقط اعداد خریدار را با همین بازه‌ها مقایسه می‌کند."
+
+msgid "Columns: size, then any of height_min/max (cm), weight_min/max (kg), chest_min/max, waist_min/max, hip_min/max (cm). Leave a cell empty when your chart has no value."
+msgstr "ستون‌ها: size و سپس هرکدام از height_min/max (سانتی‌متر)، weight_min/max (کیلوگرم)، chest_min/max، waist_min/max، hip_min/max (سانتی‌متر). اگر جدولتان مقداری ندارد، خانه را خالی بگذارید."
+
+msgid "Example (fictional)"
+msgstr "نمونه (ساختگی)"
+
+msgid "Add a chart"
+msgstr "افزودن جدول"
+
+msgid "Chart name"
+msgstr "نام جدول"
+
+msgid "Delete"
+msgstr "حذف"
+
+msgid "Note shown under every result"
+msgstr "یادداشتی که زیر هر نتیجه نمایش داده می‌شود"
+
+msgid "Chart is empty."
+msgstr "جدول خالی است."
+
+msgid "The first column must be named \"size\"."
+msgstr "نام ستون اول باید \"size\" باشد."
+
+msgid "Unknown column \"%s\" was ignored."
+msgstr "ستون ناشناخته «%s» نادیده گرفته شد."
+
+msgid "Line %d has no size label and was skipped."
+msgstr "سطر %d برچسب سایز ندارد و رد شد."
+
+msgid "%1$s range for size %2$s needs two numbers, min not above max. Skipped."
+msgstr "بازهٔ %1$s برای سایز %2$s به دو عدد نیاز دارد و حداقل نباید از حداکثر بیشتر باشد. رد شد."
+
+msgid "Size %s has no usable ranges and was skipped."
+msgstr "سایز %s بازهٔ قابل استفاده ندارد و رد شد."
+
+msgid "This compares your numbers with our size chart only. It is an estimate, not a guarantee of fit. Fit also depends on the style, fabric and how you like to wear it."
+msgstr "این ابزار فقط اعداد شما را با جدول سایز ما مقایسه می‌کند. یک تخمین است، نه تضمین اندازه بودن. اندازه بودن به مدل، پارچه و سلیقهٔ پوشیدن شما هم بستگی دارد."
+
+msgid "Height"
+msgstr "قد"
+
+msgid "Weight"
+msgstr "وزن"
+
+msgid "Chest"
+msgstr "دور سینه"
+
+msgid "Waist"
+msgstr "دور کمر"
+
+msgid "Hip"
+msgstr "دور باسن"
+
+msgid "Enter at least one number."
+msgstr "دست‌کم یک عدد وارد کنید."
+
+msgid "Your numbers fall within size %s on our chart."
+msgstr "اعداد شما در جدول ما در محدودهٔ سایز %s است."
+
+msgid "Your numbers fall between sizes %s on our chart."
+msgstr "اعداد شما در جدول ما بین سایزهای %s است."
+
+msgid "No size on our chart fits all your numbers. Closest: %s."
+msgstr "هیچ سایزی در جدول ما با همهٔ اعداد شما جور نیست. نزدیک‌ترین: %s."
+
+msgid "Your numbers are outside our chart. Please contact us before ordering."
+msgstr "اعداد شما خارج از جدول ماست. لطفاً پیش از سفارش با ما تماس بگیرید."
+
+msgid "within %1$s to %2$s"
+msgstr "بین %1$s تا %2$s"
+
+msgid "%s below the range"
+msgstr "%s کمتر از بازه"
+
+msgid "%s above the range"
+msgstr "%s بیشتر از بازه"
+
+msgid "not on this chart"
+msgstr "در این جدول نیست"
+
+msgid "Based on height and weight only. Adding chest, waist or hip makes this more reliable."
+msgstr "فقط بر اساس قد و وزن. وارد کردن دور سینه، کمر یا باسن نتیجه را قابل‌اعتمادتر می‌کند."
+
+msgid "SizeMatch: chart not found. Check Settings > SizeMatch."
+msgstr "SizeMatch: جدول پیدا نشد. تنظیمات > SizeMatch را بررسی کنید."
+
+msgid "Enter what you know. Nothing you type leaves this page or is saved."
+msgstr "هرچه می‌دانید وارد کنید. چیزی که می‌نویسید از این صفحه خارج یا ذخیره نمی‌شود."
+
+msgid "Find my size"
+msgstr "سایزم را پیدا کن"
+
+msgid "None"
+msgstr "هیچ"
+
+msgid "SizeMatch chart"
+msgstr "جدول SizeMatch"
+
+msgid "Find your size"
+msgstr "سایز خود را پیدا کنید"
+
+msgid "Chosen by your body measurements, which count first. Your height and weight fall outside this size's range on our chart."
+msgstr "بر اساس اندازه‌های بدن شما انتخاب شد که در اولویت هستند. قد و وزن شما در جدول ما خارج از بازهٔ این سایز است."
+
+msgid "cm"
+msgstr "سانتی‌متر"
+
+msgid "kg"
+msgstr "کیلوگرم"
+
+msgid "%1$s: %2$s"
+msgstr "%1$s: %2$s"
+
+msgid " or "
+msgstr " یا "

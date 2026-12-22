@@ -1,0 +1,33 @@
+# SizeMatch Chart Helper (WordPress plugin)
+
+Shoppers type their height, weight and, if they know them, chest, waist and hip. SizeMatch
+compares those numbers with **the store's own size chart** and shows which size range they fall
+in, with the reason for each measurement.
+
+- Languages: English, Persian (right-to-left), French
+- Shortcode `[sizematch chart="your-chart"]`, or a "Find your size" tab on WooCommerce products
+- Runs in the shopper's browser: nothing they type is sent, stored or put in a cookie
+- Body measurements count first; height-and-weight-only results are labelled as the weaker basis
+- Overlapping sizes show both; numbers outside the chart say so instead of guessing
+
+It does not predict fit and makes no claim about returns. It is only as good as the chart you enter.
+
+## Install
+Download the latest release zip (or zip the `sizematch/` folder), then in WordPress:
+Plugins > Add New > Upload Plugin. Requires WordPress 6.0+ and PHP 7.4+.
+
+## Set up
+1. Settings > SizeMatch: name a chart and paste CSV:
+   ```
+   size,height_min,height_max,weight_min,weight_max,chest_min,chest_max,waist_min,waist_max,hip_min,hip_max
+   S,155,165,45,57,82,88,66,72,,
+   ```
+   Any range column is optional. Height, chest, waist, hip in cm; weight in kg.
+2. Add the shortcode to a page, or choose the chart on a WooCommerce product (General tab).
+
+## Development
+- `node --test tests/*.test.js` for the comparison logic
+- `python3 tools/build_mo.py` after changing any text (rebuilds .pot and .mo, fails on missing translations)
+- See `TESTING.md` and `PROJECT.md` (scope and phases)
+
+Separate from FitRisk, which is a B2B review tool for product teams.

@@ -1,0 +1,12 @@
+.sizematch{border:1px solid rgba(0,0,0,.12);border-radius:10px;padding:1.25em;margin:1em 0;max-width:640px}
+.sizematch-intro{margin:0 0 .75em;font-size:.9em;opacity:.8}
+.sizematch-fields{display:grid;grid-template-columns:repeat(auto-fill,minmax(130px,1fr));gap:.75em;margin-bottom:1em}
+.sizematch-field{display:flex;flex-direction:column;gap:.25em;font-size:.9em}
+.sizematch-field input{width:100%;padding:.5em;box-sizing:border-box}
+.sizematch-btn{cursor:pointer}
+.sizematch-result{margin-top:1em;padding-block-start:1em;border-block-start:1px solid rgba(0,0,0,.08)}
+.sizematch-headline{font-weight:600;font-size:1.05em;margin:0 0 .5em}
+.sizematch-why{margin:0 0 .75em;padding-inline-start:1.2em}
+.sizematch-why .is-out{opacity:.75}
+.sizematch-size{list-style:none;margin-inline-start:-1.2em;font-weight:600}
+.sizematch-note,.sizematch-disclaimer{font-size:.85em;opacity:.75;margin:.5em 0 0}

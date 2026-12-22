@@ -1,0 +1,22 @@
+name: tests
+on:
+  push:
+    branches: [main]
+  pull_request:
+permissions:
+  contents: read
+jobs:
+  checks:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with: { node-version: "20" }
+      - uses: shivammathur/setup-php@v2
+        with: { php-version: "7.4" }
+      - name: PHP syntax (7.4, the minimum)
+        run: find sizematch -name '*.php' -print0 | xargs -0 -n1 php -l
+      - name: Comparison logic
+        run: node --test tests/*.test.js
+      - name: Every string translated in fa_IR and fr_FR
+        run: python3 tools/build_mo.py && git diff --exit-code -- sizematch/languages/

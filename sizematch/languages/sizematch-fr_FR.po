@@ -1,0 +1,131 @@
+msgid ""
+msgstr ""
+"Content-Type: text/plain; charset=UTF-8\n"
+"Language: fr_FR\n"
+"Plural-Forms: nplurals=2; plural=(n > 1);\n"
+
+msgid "SizeMatch charts"
+msgstr "Guides des tailles SizeMatch"
+
+msgid "SizeMatch"
+msgstr "SizeMatch"
+
+msgid "Enter your own size chart for each product type. Use the ranges your brand publishes; the helper only compares shopper numbers with these ranges."
+msgstr "Saisissez votre propre guide des tailles pour chaque type de produit. Utilisez les plages publiées par votre marque ; l'outil compare seulement les mesures du client à ces plages."
+
+msgid "Columns: size, then any of height_min/max (cm), weight_min/max (kg), chest_min/max, waist_min/max, hip_min/max (cm). Leave a cell empty when your chart has no value."
+msgstr "Colonnes : size, puis au choix height_min/max (cm), weight_min/max (kg), chest_min/max, waist_min/max, hip_min/max (cm). Laissez une cellule vide si votre guide n'a pas de valeur."
+
+msgid "Example (fictional)"
+msgstr "Exemple (fictif)"
+
+msgid "Add a chart"
+msgstr "Ajouter un guide"
+
+msgid "Chart name"
+msgstr "Nom du guide"
+
+msgid "Delete"
+msgstr "Supprimer"
+
+msgid "Note shown under every result"
+msgstr "Note affichée sous chaque résultat"
+
+msgid "Chart is empty."
+msgstr "Le tableau est vide."
+
+msgid "The first column must be named \"size\"."
+msgstr "La première colonne doit s'appeler « size »."
+
+msgid "Unknown column \"%s\" was ignored."
+msgstr "La colonne inconnue « %s » a été ignorée."
+
+msgid "Line %d has no size label and was skipped."
+msgstr "La ligne %d n'a pas de taille et a été ignorée."
+
+msgid "%1$s range for size %2$s needs two numbers, min not above max. Skipped."
+msgstr "La plage %1$s de la taille %2$s doit avoir deux nombres, le minimum ne dépassant pas le maximum. Ignorée."
+
+msgid "Size %s has no usable ranges and was skipped."
+msgstr "La taille %s n'a aucune plage utilisable et a été ignorée."
+
+msgid "This compares your numbers with our size chart only. It is an estimate, not a guarantee of fit. Fit also depends on the style, fabric and how you like to wear it."
+msgstr "Cet outil compare uniquement vos mesures à notre guide des tailles. C'est une estimation, pas une garantie. Le tombé dépend aussi du modèle, du tissu et de votre façon de porter le vêtement."
+
+msgid "Height"
+msgstr "Stature"
+
+msgid "Weight"
+msgstr "Poids"
+
+msgid "Chest"
+msgstr "Tour de poitrine"
+
+msgid "Waist"
+msgstr "Tour de taille"
+
+msgid "Hip"
+msgstr "Tour de hanches"
+
+msgid "Enter at least one number."
+msgstr "Saisissez au moins une mesure."
+
+msgid "Your numbers fall within size %s on our chart."
+msgstr "Vos mesures correspondent à la taille %s de notre guide."
+
+msgid "Your numbers fall between sizes %s on our chart."
+msgstr "Vos mesures se situent entre les tailles %s de notre guide."
+
+msgid "No size on our chart fits all your numbers. Closest: %s."
+msgstr "Aucune taille de notre guide ne correspond à toutes vos mesures. La plus proche : %s."
+
+msgid "Your numbers are outside our chart. Please contact us before ordering."
+msgstr "Vos mesures sont hors de notre guide. Contactez-nous avant de commander."
+
+msgid "within %1$s to %2$s"
+msgstr "entre %1$s et %2$s"
+
+msgid "%s below the range"
+msgstr "%s sous la plage"
+
+msgid "%s above the range"
+msgstr "%s au-dessus de la plage"
+
+msgid "not on this chart"
+msgstr "absent de ce guide"
+
+msgid "Based on height and weight only. Adding chest, waist or hip makes this more reliable."
+msgstr "Basé uniquement sur la stature et le poids. Ajouter le tour de poitrine, de taille ou de hanches rend le résultat plus fiable."
+
+msgid "SizeMatch: chart not found. Check Settings > SizeMatch."
+msgstr "SizeMatch : guide introuvable. Vérifiez Réglages > SizeMatch."
+
+msgid "Enter what you know. Nothing you type leaves this page or is saved."
+msgstr "Saisissez ce que vous connaissez. Rien de ce que vous tapez ne quitte cette page ni n'est enregistré."
+
+msgid "Find my size"
+msgstr "Trouver ma taille"
+
+msgid "None"
+msgstr "Aucun"
+
+msgid "SizeMatch chart"
+msgstr "Guide SizeMatch"
+
+msgid "Find your size"
+msgstr "Trouvez votre taille"
+
+msgid "Chosen by your body measurements, which count first. Your height and weight fall outside this size's range on our chart."
+msgstr "Choisie selon vos mesures du corps, qui comptent en premier. Votre stature et votre poids sont hors de la plage de cette taille dans notre guide."
+
+msgid "cm"
+msgstr "cm"
+
+msgid "kg"
+msgstr "kg"
+
+msgid "%1$s: %2$s"
+msgstr "%1$s : %2$s"
+
+msgid " or "
+msgstr " ou "

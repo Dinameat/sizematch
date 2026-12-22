@@ -1,0 +1,6 @@
+test-results/*.png
+!test-results/*_body_first.png
+!test-results/admin_settings.png
+!test-results/woocommerce_tab.png
+__pycache__/
+*.zip
