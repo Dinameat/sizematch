@@ -4,7 +4,7 @@ Tags: size chart, size guide, woocommerce, fit
 Requires at least: 6.0
 Tested up to: 7.2
 Requires PHP: 7.4
-Stable tag: 0.1.0
+Stable tag: 0.1.1
 License: GPLv2 or later
 
 Shoppers compare their own height, weight and body measurements with YOUR size chart and see which size range their numbers fall in, and why.
@@ -31,7 +31,14 @@ What it is not: it does not predict fit, does not learn from shoppers, and makes
 
 English, Persian (fa_IR) and French (fr_FR) included.
 
+== Credit ==
+
+Made by dinacloset.com. A small "Size helper by dinacloset.com" link shows under the helper; the store owner can turn it off in Settings > SizeMatch.
+
 == Changelog ==
+
+= 0.1.1 =
+* Credit to dinacloset.com in plugin details and under the helper (can be turned off).
 
 = 0.1.0 =
 * First version.

@@ -90,6 +90,14 @@ function sizematch_shortcode( $atts ) {
 		</form>
 		<div class="sizematch-result" aria-live="polite" hidden></div>
 		<p class="sizematch-disclaimer"><?php echo esc_html( $disclaimer ); ?></p>
+		<?php if ( '1' === (string) get_option( SIZEMATCH_CREDIT_OPTION, '1' ) ) : ?>
+			<p class="sizematch-credit">
+				<?php
+				/* translators: %s: link to dinacloset.com */
+				printf( esc_html__( 'Size helper by %s', 'sizematch' ), '<a href="' . esc_url( SIZEMATCH_CREDIT_URL ) . '" target="_blank" rel="noopener">dinacloset.com</a>' );
+				?>
+			</p>
+		<?php endif; ?>
 	</div>
 	<?php
 	return ob_get_clean();

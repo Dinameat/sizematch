@@ -30,6 +30,17 @@ add_action(
 		);
 		register_setting(
 			'sizematch',
+			SIZEMATCH_CREDIT_OPTION,
+			array(
+				'type'              => 'string',
+				'sanitize_callback' => function ( $v ) {
+					return '1' === (string) $v ? '1' : '0';
+				},
+				'default'           => '1',
+			)
+		);
+		register_setting(
+			'sizematch',
 			SIZEMATCH_DISCLAIMER_OPTION,
 			array(
 				'type'              => 'string',
@@ -114,7 +125,17 @@ function sizematch_render_admin() {
 			<?php endforeach; ?>
 			<h2><?php esc_html_e( 'Note shown under every result', 'sizematch' ); ?></h2>
 			<textarea name="<?php echo esc_attr( SIZEMATCH_DISCLAIMER_OPTION ); ?>" rows="3" class="large-text" placeholder="<?php echo esc_attr( sizematch_default_disclaimer() ); ?>"><?php echo esc_textarea( $disclaimer ); ?></textarea>
+			<p>
+				<input type="hidden" name="<?php echo esc_attr( SIZEMATCH_CREDIT_OPTION ); ?>" value="0">
+				<label><input type="checkbox" name="<?php echo esc_attr( SIZEMATCH_CREDIT_OPTION ); ?>" value="1" <?php checked( '1', get_option( SIZEMATCH_CREDIT_OPTION, '1' ) ); ?>> <?php esc_html_e( 'Show "by dinacloset.com" under the size helper', 'sizematch' ); ?></label>
+			</p>
 			<?php submit_button(); ?>
+			<p class="description">
+				<?php
+				/* translators: %s: link to dinacloset.com */
+				printf( esc_html__( 'SizeMatch is made by %s.', 'sizematch' ), '<a href="' . esc_url( SIZEMATCH_CREDIT_URL ) . '" target="_blank" rel="noopener">dinacloset.com</a>' );
+				?>
+			</p>
 		</form>
 	</div>
 	<?php

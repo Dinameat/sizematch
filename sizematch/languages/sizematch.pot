@@ -29,6 +29,12 @@ msgstr ""
 msgid "Note shown under every result"
 msgstr ""
 
+msgid "Show \"by dinacloset.com\" under the size helper"
+msgstr ""
+
+msgid "SizeMatch is made by %s."
+msgstr ""
+
 msgid "Chart is empty."
 msgstr ""
 
@@ -117,6 +123,9 @@ msgid "Enter what you know. Nothing you type leaves this page or is saved."
 msgstr ""
 
 msgid "Find my size"
+msgstr ""
+
+msgid "Size helper by %s"
 msgstr ""
 
 msgid "None"

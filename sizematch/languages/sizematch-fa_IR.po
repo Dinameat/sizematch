@@ -129,3 +129,12 @@ msgstr "%1$s: %2$s"
 
 msgid " or "
 msgstr " یا "
+
+msgid "Show \"by dinacloset.com\" under the size helper"
+msgstr "نمایش «از dinacloset.com» زیر راهنمای سایز"
+
+msgid "SizeMatch is made by %s."
+msgstr "SizeMatch ساختهٔ %s است."
+
+msgid "Size helper by %s"
+msgstr "راهنمای سایز از %s"
