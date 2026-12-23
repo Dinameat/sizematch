@@ -15,7 +15,7 @@ in, with the reason for each measurement.
 It does not predict fit and makes no claim about returns. It is only as good as the chart you enter.
 
 ## Install
-Download `dist/sizematch-0.1.1.zip` (or zip the `sizematch/` folder), then in WordPress:
+Download `dist/sizematch-0.1.2.zip` (or zip the `sizematch/` folder), then in WordPress:
 Plugins > Add New > Upload Plugin. Requires WordPress 6.0+ and PHP 7.4+.
 
 ## Set up
