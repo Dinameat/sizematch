@@ -1,6 +1,8 @@
 # SizeMatch Chart Helper (WordPress plugin)
 
-Made by [dinacloset.com](https://dinacloset.com).
+**Created by Dina Torabi** — website: [dinacloset.com](https://dinacloset.com) · GitHub: [@Dinameat](https://github.com/Dinameat)
+
+> **Attribution:** SizeMatch Chart Helper was designed and built by Dina Torabi for [dinacloset.com](https://dinacloset.com). If you reuse or adapt it, please keep this credit, the site name dinacloset.com and a link back to [@Dinameat/sizematch](https://github.com/Dinameat/sizematch). Released under the GNU GPL v2.0 or later (see LICENSE).
 
 Shoppers type their height, weight and, if they know them, chest, waist and hip. SizeMatch
 compares those numbers with **the store's own size chart** and shows which size range they fall
@@ -33,3 +35,7 @@ Plugins > Add New > Upload Plugin. Requires WordPress 6.0+ and PHP 7.4+.
 - See `TESTING.md` and `PROJECT.md` (scope and phases)
 
 Separate from FitRisk, which is a B2B review tool for product teams.
+
+## Author & License
+
+Created by **Dina Torabi** for **[dinacloset.com](https://dinacloset.com)** (GitHub: [@Dinameat](https://github.com/Dinameat)). Licensed under the [GNU General Public License v2.0 or later](LICENSE) (GPL-2.0-or-later). You may use, modify and share it, but any copy or modified version must keep the copyright notice, the credit to Dina Torabi and the site name dinacloset.com, and anything you distribute based on it must stay under the same GPL license with its source code available.

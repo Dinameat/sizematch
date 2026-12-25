@@ -6,7 +6,7 @@
  * Version:           0.1.2
  * Requires at least: 6.0
  * Requires PHP:      7.4
- * Author:            dinacloset.com
+ * Author:            Dina Torabi
  * Author URI:        https://dinacloset.com
  * License:           GPL-2.0-or-later
  * Text Domain:       sizematch
